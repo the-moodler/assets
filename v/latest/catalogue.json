@@ -7,6 +7,7 @@
   "site-icons",
   "link-icons",
   "ui-icons",
+  "topic-icons",
   "symbols",
   "branding"
  ],
@@ -3044,6 +3045,699 @@
    ],
    "credit": "The Moodler's logo: Moodle's own mark, unchanged, with The Moodler's download badge. Moodle is a registered trademark of Moodle Pty Ltd.",
    "owner": "third-party"
+  },
+  {
+   "name": "vscode",
+   "category": "site-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "site-icons/vscode-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "site-icons/vscode-24.png"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "site-icons/vscode-256.png"
+    }
+   ],
+   "credit": "Visual Studio Code's own icon from its website, unchanged.",
+   "owner": "third-party"
+  },
+  {
+   "name": "python",
+   "category": "site-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "site-icons/python-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "site-icons/python-24.png"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "site-icons/python-256.png"
+    }
+   ],
+   "credit": "Python's own icon from python.org, unchanged. The Python logos are trademarks of the Python Software Foundation.",
+   "owner": "third-party"
+  },
+  {
+   "name": "jupyter",
+   "category": "site-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "site-icons/jupyter-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "site-icons/jupyter-24.png"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "site-icons/jupyter-256.png"
+    }
+   ],
+   "credit": "Jupyter's own icon from jupyter.org, unchanged.",
+   "owner": "third-party"
+  },
+  {
+   "name": "git",
+   "category": "site-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "site-icons/git-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "site-icons/git-24.png"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "site-icons/git-256.png"
+    }
+   ],
+   "credit": "Git's own icon from git-scm.com, unchanged. The Git logo is by Jason Long, under CC BY 3.0.",
+   "owner": "third-party"
+  },
+  {
+   "name": "colab",
+   "category": "site-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "site-icons/colab-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "site-icons/colab-24.png"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "site-icons/colab-256.png"
+    }
+   ],
+   "credit": "Google Colab's own icon from its website, unchanged.",
+   "owner": "third-party"
+  },
+  {
+   "name": "pypi",
+   "category": "site-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "site-icons/pypi-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "site-icons/pypi-24.png"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "site-icons/pypi-256.png"
+    }
+   ],
+   "credit": "PyPI's own icon from pypi.org, unchanged.",
+   "owner": "third-party"
+  },
+  {
+   "name": "phone",
+   "category": "link-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "link-icons/phone-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "link-icons/phone-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "link-icons/phone-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "link-icons/phone-256.png"
+    }
+   ],
+   "credit": "A telephone handset, drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "email",
+   "category": "link-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "link-icons/email-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "link-icons/email-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "link-icons/email-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "link-icons/email-256.png"
+    }
+   ],
+   "credit": "An envelope, drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "new-tab",
+   "category": "link-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "link-icons/new-tab-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "link-icons/new-tab-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "link-icons/new-tab-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "link-icons/new-tab-256.png"
+    }
+   ],
+   "credit": "A link that opens in a new tab, drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "clock",
+   "category": "ui-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "ui-icons/clock-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "ui-icons/clock-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "ui-icons/clock-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "ui-icons/clock-256.png"
+    }
+   ],
+   "credit": "A clock, drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "calendar",
+   "category": "ui-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "ui-icons/calendar-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "ui-icons/calendar-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "ui-icons/calendar-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "ui-icons/calendar-256.png"
+    }
+   ],
+   "credit": "A calendar, drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "laptop",
+   "category": "ui-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "ui-icons/laptop-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "ui-icons/laptop-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "ui-icons/laptop-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "ui-icons/laptop-256.png"
+    }
+   ],
+   "credit": "A laptop, drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "first-steps",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/first-steps-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/first-steps-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/first-steps-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/first-steps-256.png"
+    }
+   ],
+   "credit": "The number 1 in a circle, for a first step. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "notebooks",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/notebooks-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/notebooks-24.png"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/notebooks-256.png"
+    }
+   ],
+   "credit": "An outline of Python's two snakes. Drawn for The Moodler from the shape of the Python logo, which belongs to the Python Software Foundation.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "calculations",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/calculations-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/calculations-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/calculations-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/calculations-256.png"
+    }
+   ],
+   "credit": "A calculator. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "decisions",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/decisions-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/decisions-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/decisions-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/decisions-256.png"
+    }
+   ],
+   "credit": "A fork in the road. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "loops",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/loops-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/loops-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/loops-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/loops-256.png"
+    }
+   ],
+   "credit": "Two circling arrows. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "functions",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/functions-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/functions-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/functions-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/functions-256.png"
+    }
+   ],
+   "credit": "A value going into a box and coming out again. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "collections",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/collections-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/collections-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/collections-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/collections-256.png"
+    }
+   ],
+   "credit": "Three boxes. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "documentation",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/documentation-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/documentation-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/documentation-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/documentation-256.png"
+    }
+   ],
+   "credit": "A page of text. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "api",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/api-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/api-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/api-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/api-256.png"
+    }
+   ],
+   "credit": "A chip with three traces, each ending in a small circle. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "testing",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/testing-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/testing-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/testing-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/testing-256.png"
+    }
+   ],
+   "credit": "A bug, for debugging. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "packaging",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/packaging-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/packaging-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/packaging-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/packaging-256.png"
+    }
+   ],
+   "credit": "A box. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "showcase",
+   "category": "topic-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "topic-icons/showcase-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "topic-icons/showcase-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "topic-icons/showcase-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "topic-icons/showcase-256.png"
+    }
+   ],
+   "credit": "A star. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "person",
+   "category": "link-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "link-icons/person-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "link-icons/person-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "link-icons/person-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "link-icons/person-256.png"
+    }
+   ],
+   "credit": "A person. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "globe",
+   "category": "link-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "link-icons/globe-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "link-icons/globe-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "link-icons/globe-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "link-icons/globe-256.png"
+    }
+   ],
+   "credit": "A globe, for a web link. Drawn for The Moodler.",
+   "owner": "the-moodler"
   }
  ]
 }

@@ -7,6 +7,12 @@
   - [SharePoint](#sharepoint)
   - [Teams](#teams)
   - [Zoom](#zoom)
+  - [Visual Studio Code](#visual-studio-code)
+  - [Python](#python)
+  - [Jupyter](#jupyter)
+  - [Git](#git)
+  - [Google Colab](#google-colab)
+  - [PyPI](#pypi)
 
 ## About
 
@@ -51,6 +57,48 @@ The names, logos and trademarks belong to their owners. They're used only to say
 - **Files:** [zoom-16.png](https://the-moodler.github.io/assets/v/1/site-icons/zoom-16.png) · [zoom-16.svg](https://the-moodler.github.io/assets/v/1/site-icons/zoom-16.svg) · [zoom-24.png](https://the-moodler.github.io/assets/v/1/site-icons/zoom-24.png) · [zoom-24.svg](https://the-moodler.github.io/assets/v/1/site-icons/zoom-24.svg) · [zoom-256.png](https://the-moodler.github.io/assets/v/1/site-icons/zoom-256.png)
 - **Owner:** Zoom Communications, Inc. Zoom is its trademark.
 
+### ![vscode-24]Visual Studio Code
+
+- **Official icon:** [code.visualstudio.com](https://code.visualstudio.com/assets/apple-touch-icon.png), the site's own icon.
+- **Ours:** a copy, unchanged apart from the size.
+- **Files:** [vscode-16.png](https://the-moodler.github.io/assets/v/1/site-icons/vscode-16.png) · [vscode-24.png](https://the-moodler.github.io/assets/v/1/site-icons/vscode-24.png) · [vscode-256.png](https://the-moodler.github.io/assets/v/1/site-icons/vscode-256.png)
+- **Owner:** Microsoft Corporation. Visual Studio Code and its logo belong to their owner.
+
+### ![python-24]Python
+
+- **Official icon:** [python.org](https://www.python.org/static/apple-touch-icon-144x144-precomposed.png), the site's own icon.
+- **Ours:** a copy, unchanged apart from the size.
+- **Files:** [python-16.png](https://the-moodler.github.io/assets/v/1/site-icons/python-16.png) · [python-24.png](https://the-moodler.github.io/assets/v/1/site-icons/python-24.png) · [python-256.png](https://the-moodler.github.io/assets/v/1/site-icons/python-256.png)
+- **Owner:** The Python Software Foundation. Python and its logo belong to their owner.
+
+### ![jupyter-24]Jupyter
+
+- **Official icon:** [jupyter.org](https://jupyter.org/assets/favicons/apple-touch-icon-180x180.png), the site's own icon.
+- **Ours:** a copy, unchanged apart from the size.
+- **Files:** [jupyter-16.png](https://the-moodler.github.io/assets/v/1/site-icons/jupyter-16.png) · [jupyter-24.png](https://the-moodler.github.io/assets/v/1/site-icons/jupyter-24.png) · [jupyter-256.png](https://the-moodler.github.io/assets/v/1/site-icons/jupyter-256.png)
+- **Owner:** Project Jupyter. Jupyter and its logo belong to their owner.
+
+### ![git-24]Git
+
+- **Official icon:** [git-scm.com](https://git-scm.com/favicon.ico), the site's own icon.
+- **Ours:** a copy, unchanged apart from the size.
+- **Files:** [git-16.png](https://the-moodler.github.io/assets/v/1/site-icons/git-16.png) · [git-24.png](https://the-moodler.github.io/assets/v/1/site-icons/git-24.png) · [git-256.png](https://the-moodler.github.io/assets/v/1/site-icons/git-256.png)
+- **Owner:** The Software Freedom Conservancy. Git and its logo belong to their owner.
+
+### ![colab-24]Google Colab
+
+- **Official icon:** [colab.research.google.com](https://colab.research.google.com/), the site's own icon.
+- **Ours:** a copy, unchanged apart from the size.
+- **Files:** [colab-16.png](https://the-moodler.github.io/assets/v/1/site-icons/colab-16.png) · [colab-24.png](https://the-moodler.github.io/assets/v/1/site-icons/colab-24.png) · [colab-256.png](https://the-moodler.github.io/assets/v/1/site-icons/colab-256.png)
+- **Owner:** Google LLC. Google Colab and its logo belong to their owner.
+
+### ![pypi-24]PyPI
+
+- **Official icon:** [pypi.org](https://pypi.org/static/images/favicon.35549fe8.ico), the site's own icon.
+- **Ours:** a copy, unchanged apart from the size.
+- **Files:** [pypi-16.png](https://the-moodler.github.io/assets/v/1/site-icons/pypi-16.png) · [pypi-24.png](https://the-moodler.github.io/assets/v/1/site-icons/pypi-24.png) · [pypi-256.png](https://the-moodler.github.io/assets/v/1/site-icons/pypi-256.png)
+- **Owner:** The Python Software Foundation. PyPI and its logo belong to their owner.
+
 ![md] [Back to version 1](https://github.com/the-moodler/assets/blob/master/v/1/readme.md)
 
 <!-- Reusable icon references -->
@@ -62,3 +110,9 @@ The names, logos and trademarks belong to their owners. They're used only to say
 [sharepoint-24]: sharepoint-24.png
 [teams-24]: teams-24.png
 [zoom-24]: zoom-24.png
+[vscode-24]: vscode-24.png
+[python-24]: python-24.png
+[jupyter-24]: jupyter-24.png
+[git-24]: git-24.png
+[colab-24]: colab-24.png
+[pypi-24]: pypi-24.png
