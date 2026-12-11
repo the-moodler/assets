@@ -1,0 +1,72 @@
+:root {
+    color-scheme: light dark;
+    --accent: #a44800;
+    --surface: #fff;
+    --line: #d6d6d6;
+    --muted: #555;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #fafafa;
+    color: #222;
+    font: 1rem/1.6 system-ui, sans-serif;
+}
+
+main { max-width: 1200px; margin: auto; padding: 2rem 1.25rem; }
+a { color: var(--accent); }
+h1 { line-height: 1.2; }
+h1 img { vertical-align: middle; }
+h2 { font-size: 1.3rem; margin-top: 2rem; }
+.back { display: inline-flex; align-items: center; gap: .5rem; }
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: var(--surface);
+    margin: 1.5rem 0;
+}
+
+th, td { padding: .8rem; border: 1px solid var(--line); text-align: left; }
+td img { display: block; max-width: 256px; }
+td a { overflow-wrap: anywhere; }
+td:last-child a { display: inline-block; }
+code { overflow-wrap: anywhere; font-size: .85em; }
+pre { white-space: pre-wrap; border: 1px solid var(--line); border-radius: 6px; padding: 1rem; }
+
+button, input {
+    font: inherit;
+    padding: .45rem .7rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface);
+    color: inherit;
+}
+
+button { cursor: pointer; }
+.copy-url { margin-left: .75rem; font-size: .8rem; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #2274b6; outline-offset: 3px; }
+input[type=search] { display: block; width: 100%; margin-top: .5rem; }
+.status { display: block; min-height: 1.6em; margin-top: 1rem; color: var(--muted); }
+[hidden] { display: none !important; }
+
+@media (max-width: 540px) {
+    main { padding: 1rem .75rem; }
+    th, td { padding: .5rem; }
+    .copy-url { display: block; margin: .4rem 0 0; }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root { --accent: #ffad66; --surface: #242424; --line: #555; --muted: #bbb; }
+    body { background: #181818; color: #eee; }
+}
+
+@media print {
+    .back, button, .search-controls, .status { display: none; }
+    body { background: #fff; color: #000; }
+    th, td { border-color: #999; }
+    tr { break-inside: avoid; }
+    h1, h2 { break-after: avoid; }
+}
