@@ -3738,6 +3738,90 @@
    ],
    "credit": "A globe, for a web link. Drawn for The Moodler.",
    "owner": "the-moodler"
+  },
+  {
+   "name": "students",
+   "category": "ui-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "ui-icons/students-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "ui-icons/students-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "ui-icons/students-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "ui-icons/students-256.png"
+    }
+   ],
+   "credit": "A graduation cap, for students. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "requirements",
+   "category": "ui-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "ui-icons/requirements-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "ui-icons/requirements-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "ui-icons/requirements-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "ui-icons/requirements-256.png"
+    }
+   ],
+   "credit": "A checklist, for what is needed. Drawn for The Moodler.",
+   "owner": "the-moodler"
+  },
+  {
+   "name": "images",
+   "category": "ui-icons",
+   "files": [
+    {
+     "size": 16,
+     "type": "png",
+     "path": "ui-icons/images-16.png"
+    },
+    {
+     "size": 24,
+     "type": "png",
+     "path": "ui-icons/images-24.png"
+    },
+    {
+     "size": 24,
+     "type": "svg",
+     "path": "ui-icons/images-24.svg"
+    },
+    {
+     "size": 256,
+     "type": "png",
+     "path": "ui-icons/images-256.png"
+    }
+   ],
+   "credit": "A picture with a sun and hills, for images. Drawn for The Moodler.",
+   "owner": "the-moodler"
   }
  ]
 }
