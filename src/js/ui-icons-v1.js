@@ -21,13 +21,15 @@
         block.after(copyButton(block.textContent.trimEnd(), "Copy example"));
     });
 
-    if (document.body.dataset.page === "icon") {
+    const isCatalogue = document.body.dataset.page === "catalogue";
+
+    if (!isCatalogue) {
         document.querySelectorAll("tbody td:last-child a").forEach(link => {
             link.after(copyButton(link.href, "Copy URL", "copy-url"));
         });
     }
 
-    if (document.body.dataset.page === "catalogue") {
+    if (isCatalogue) {
         const table = document.querySelector("table");
         const controls = document.createElement("div");
         controls.className = "search-controls";

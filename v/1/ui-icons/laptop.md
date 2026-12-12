@@ -1,5 +1,11 @@
+---
+title: Laptop
+layout: ui-icons
+icon_page: icon
+permalink: /v/1/ui-icons/laptop
+---
 
-# ![](laptop-24.png) Laptop
+# [laptop](laptop-24.png)
 
 <a class="back" href="./"><img src="pages-16.png" alt="" width="16" height="16"> Back to UI icons</a>
 
@@ -17,13 +23,13 @@ One icon design, available in the following sizes and formats.
 ## Use in Markdown
 
 ```markdown
-![laptop](https://the-moodler.github.io/assets/v/1/ui-icons/laptop-24.png)
+![laptop](laptop-24.png)
 ```
 
 ## Use in HTML
 
 ```html
-<img src="https://the-moodler.github.io/assets/v/1/ui-icons/laptop-24.png" alt="laptop" height="24">
+<img src="laptop-24.png" alt="laptop" height="24">
 ```
 
 Icons by ![moodler](../branding/moodler/moodler-16.png) [The Moodler](../../../). See ![file](../file-icons/f/file-16.png) [licence and attribution](../../../LICENSE).

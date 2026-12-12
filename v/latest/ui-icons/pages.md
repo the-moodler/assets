@@ -1,5 +1,11 @@
+---
+title: Pages
+layout: ui-icons
+icon_page: icon
+permalink: /v/latest/ui-icons/pages
+---
 
-# ![](pages-24.png) Pages
+# [pages](pages-24.png)
 
 <a class="back" href="./"><img src="pages-16.png" alt="" width="16" height="16"> Back to UI icons</a>
 
@@ -18,13 +24,13 @@ One icon design, available in the following sizes and formats.
 ## Use in Markdown
 
 ```markdown
-![pages](https://the-moodler.github.io/assets/v/latest/ui-icons/pages-24.png)
+![pages](pages-24.png)
 ```
 
 ## Use in HTML
 
 ```html
-<img src="https://the-moodler.github.io/assets/v/latest/ui-icons/pages-24.png" alt="pages" height="24">
+<img src="pages-24.png" alt="pages" height="24">
 ```
 
 Icons by ![moodler](../branding/moodler/moodler-16.png) [The Moodler](../../../). See ![file](../file-icons/f/file-16.png) [licence and attribution](../../../LICENSE).
