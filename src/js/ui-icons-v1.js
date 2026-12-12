@@ -21,7 +21,7 @@
         block.after(copyButton(block.textContent.trimEnd(), "Copy example"));
     });
 
-    const isCatalogue = window.location.pathname.endsWith("/ui-icons/");
+    const isCatalogue = document.body.dataset.page === "catalogue";
 
     if (!isCatalogue) {
         document.querySelectorAll("tbody td:last-child a").forEach(link => {

@@ -1,37 +1,35 @@
 ---
-title: Students | Moodler Assets
+title: Students
 layout: ui-icons
-permalink: /v/latest/ui-icons/students/
+icon_page: icon
+permalink: /v/latest/ui-icons/students
 ---
 
-# ![](https://the-moodler.github.io/assets/v/latest/ui-icons/students-24.png) Students
+# [students](students-24.png)
 
-<a class="back" href="https://the-moodler.github.io/assets/v/latest/ui-icons/">
-<img src="https://the-moodler.github.io/assets/v/latest/ui-icons/pages-16.png" alt="" width="16" height="16">
-Back to UI icons</a>
-<output id="copy-status" class="status" aria-live="polite"></output>
+<a class="back" href="./"><img src="pages-16.png" alt="" width="16" height="16"> Back to UI icons</a>
 
 One icon design, available in the following sizes and formats.
 
 ## Files
 
-| Preview                                                                                                        | File                                                                                        |
-| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/students-16.png" alt="students" height="16">  | [students-16.png](https://the-moodler.github.io/assets/v/latest/ui-icons/students-16.png)   |
-| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/students-24.png" alt="students" height="24">  | [students-24.png](https://the-moodler.github.io/assets/v/latest/ui-icons/students-24.png)   |
-| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/students-24.svg" alt="students" height="24">  | [students-24.svg](https://the-moodler.github.io/assets/v/latest/ui-icons/students-24.svg)   |
-| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/students-256.png" alt="students" height="24"> | [students-256.png](https://the-moodler.github.io/assets/v/latest/ui-icons/students-256.png) |
+| Preview                                                 | File                                 |
+| ------------------------------------------------------- | ------------------------------------ |
+| <img src="students-16.png" alt="students" height="16">  | [students-16.png](students-16.png)   |
+| <img src="students-24.png" alt="students" height="24">  | [students-24.png](students-24.png)   |
+| <img src="students-24.svg" alt="students" height="24">  | [students-24.svg](students-24.svg)   |
+| <img src="students-256.png" alt="students" height="24"> | [students-256.png](students-256.png) |
 
 ## Use in Markdown
 
 ```markdown
-![students](https://the-moodler.github.io/assets/v/latest/ui-icons/students-24.png)
+![students](students-24.png)
 ```
 
 ## Use in HTML
 
 ```html
-<img src="https://the-moodler.github.io/assets/v/latest/ui-icons/students-24.png" alt="students" height="24">
+<img src="students-24.png" alt="students" height="24">
 ```
 
-Icons by ![moodler](https://the-moodler.github.io/assets/v/latest/branding/moodler/moodler-16.png) [The Moodler](https://the-moodler.github.io/assets/). See ![file](https://the-moodler.github.io/assets/v/latest/file-icons/f/file-16.png) [licence and attribution](https://github.com/the-moodler/assets/blob/master/LICENSE).
+Icons by ![moodler](../branding/moodler/moodler-16.png) [The Moodler](../../../). See ![file](../file-icons/f/file-16.png) [licence and attribution](../../../LICENSE).

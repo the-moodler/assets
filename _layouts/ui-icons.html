@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="{{ '/src/css/ui-icons-v1.css' | relative_url }}">
     <script src="{{ '/src/js/ui-icons-v1.js' | relative_url }}" defer></script>
 </head>
-<body>
+<body data-page="{{ page.icon_page | default: 'catalogue' }}">
     <main>
         {{ content }}
         <output id="copy-status" class="status" aria-live="polite"></output>
