@@ -1,18 +1,26 @@
+---
+title: Clock | Moodler Assets
+layout: ui-icons
+permalink: /v/latest/ui-icons/clock/
+---
 
-# ![](clock-24.png) Clock
+# ![](https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.png) Clock
 
-<a class="back" href="./"><img src="pages-16.png" alt="" width="16" height="16"> Back to UI icons</a>
+<a class="back" href="https://the-moodler.github.io/assets/v/latest/ui-icons/">
+<img src="https://the-moodler.github.io/assets/v/latest/ui-icons/pages-16.png" alt="" width="16" height="16">
+Back to UI icons</a>
+<output id="copy-status" class="status" aria-live="polite"></output>
 
 One icon design, available in the following sizes and formats.
 
 ## Files
 
-| Preview                                           | File                           |
-| ------------------------------------------------- | ------------------------------ |
-| <img src="clock-16.png" alt="clock" height="16">  | [clock-16.png](clock-16.png)   |
-| <img src="clock-24.png" alt="clock" height="24">  | [clock-24.png](clock-24.png)   |
-| <img src="clock-24.svg" alt="clock" height="24">  | [clock-24.svg](clock-24.svg)   |
-| <img src="clock-256.png" alt="clock" height="24"> | [clock-256.png](clock-256.png) |
+| Preview                                                                                                  | File                                                                                  |
+| -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/clock-16.png" alt="clock" height="16">  | [clock-16.png](https://the-moodler.github.io/assets/v/latest/ui-icons/clock-16.png)   |
+| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.png" alt="clock" height="24">  | [clock-24.png](https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.png)   |
+| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.svg" alt="clock" height="24">  | [clock-24.svg](https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.svg)   |
+| <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/clock-256.png" alt="clock" height="24"> | [clock-256.png](https://the-moodler.github.io/assets/v/latest/ui-icons/clock-256.png) |
 
 ## Use in Markdown
 
@@ -26,4 +34,4 @@ One icon design, available in the following sizes and formats.
 <img src="https://the-moodler.github.io/assets/v/latest/ui-icons/clock-24.png" alt="clock" height="24">
 ```
 
-Icons by ![moodler](../branding/moodler/moodler-16.png) [The Moodler](../../../). See ![file](../file-icons/f/file-16.png) [licence and attribution](../../../LICENSE).
+Icons by ![moodler](https://the-moodler.github.io/assets/v/latest/branding/moodler/moodler-16.png) [The Moodler](https://the-moodler.github.io/assets/). See ![file](https://the-moodler.github.io/assets/v/latest/file-icons/f/file-16.png) [licence and attribution](https://github.com/the-moodler/assets/blob/master/LICENSE).
