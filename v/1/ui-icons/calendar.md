@@ -26,13 +26,13 @@ One icon design, available in the following sizes and formats.
 ## Use in Markdown
 
 ```markdown
-![calendar](https://the-moodler.github.io/assets/v/1/ui-icons/calendar-24.png)
+![calendar](calendar-24.png)
 ```
 
 ## Use in HTML
 
 ```html
-<img src="https://the-moodler.github.io/assets/v/1/ui-icons/calendar-24.png" alt="calendar" height="24">
+<img src="calendar-24.png" alt="calendar" height="24">
 ```
 
 Icons by ![moodler](../branding/moodler/moodler-16.png) [The Moodler](../../../). See ![file](../file-icons/f/file-16.png) [licence and attribution](../../../LICENSE).
